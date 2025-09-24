@@ -8,3 +8,5 @@ PSfBB practical session
 
 Trial project aiming to develop R skills and git
 
+pull first
+
